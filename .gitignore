@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# N05 - BNPL RESEARCH PROJECT
+# ==========================================
+
+# Research datasets
+data/raw/
+data/processed/
+
+# VS Code local configuration
+.vscode/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+*.tmp
+Thumbs.db
+.DS_Store
