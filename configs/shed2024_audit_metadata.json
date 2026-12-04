@@ -1,0 +1,228 @@
+{
+  "study": "2024 Survey of Household Economics and Decisionmaking (SHED)",
+  "source_organization": "Board of Governors of the Federal Reserve System",
+  "dataset_year": 2024,
+  "dataset_expected_rows": 12295,
+  "dataset_expected_columns_reference": 751,
+  "expected_bnpl1": {"No": 10625, "Yes": 1670},
+  "expected_bnpl3_within_bnpl_users": {"No": 1312, "Yes": 358},
+  "id_candidates": ["shedid", "CaseID", "caseid"],
+  "binary_value_mapping": {
+    "yes": 1,
+    "no": 0,
+    "1": 1,
+    "1.0": 1,
+    "0": 0,
+    "0.0": 0
+  },
+  "target_definition": {
+    "filter_variable": "BNPL1",
+    "filter_value_csv": "Yes",
+    "filter_value_codebook": 1,
+    "target_variable": "BNPL3",
+    "negative_value_csv": "No",
+    "negative_value_codebook": 0,
+    "positive_value_csv": "Yes",
+    "positive_value_codebook": 1,
+    "negative_label": "Chưa từng chậm thanh toán BNPL trong 12 tháng qua",
+    "positive_label": "Từng chậm thanh toán BNPL trong 12 tháng qua"
+  },
+  "features": {
+    "ppage": {
+      "description_vi": "Tuổi của người trả lời khảo sát",
+      "codebook_type": "Numeric (int)",
+      "csv_type_expected": "int64",
+      "valid_min": 18,
+      "valid_max": 97,
+      "domain": "Nhân khẩu học",
+      "csv_labels": [],
+      "value_labels": {},
+      "model_type": "numeric",
+      "notes": "Biến tuổi; Codebook SHED 2024 ghi miền 18–97."
+    },
+    "ppeduc5": {
+      "description_vi": "Trình độ học vấn (5 nhóm)",
+      "codebook_type": "Numeric (byte) có value labels",
+      "csv_type_expected": "object/string (nhãn chữ trong public CSV)",
+      "valid_codes": [1, 2, 3, 4, 5],
+      "domain": "Nhân khẩu học",
+      "csv_labels": [
+        "No high school diploma or GED",
+        "High school graduate (high school diploma or the equivalent GED)",
+        "Some college or Associate's degree",
+        "Bachelor's degree",
+        "Master’s degree or higher"
+      ],
+      "value_labels": {
+        "1": "No high school diploma or GED",
+        "2": "High school graduate (high school diploma or the equivalent GED)",
+        "3": "Some college or Associate's degree",
+        "4": "Bachelor's degree",
+        "5": "Master’s degree or higher"
+      },
+      "model_type": "ordinal_categorical",
+      "notes": "Codebook dùng mã 1–5; public CSV đang dùng nhãn chữ. Không tự xem các mức là khoảng cách số bằng nhau."
+    },
+    "pphhsize": {
+      "description_vi": "Quy mô hộ gia đình (số người trong hộ)",
+      "codebook_type": "Numeric (byte)",
+      "csv_type_expected": "int64",
+      "valid_min": 1,
+      "valid_max": 10,
+      "domain": "Nhân khẩu học",
+      "csv_labels": [],
+      "value_labels": {},
+      "model_type": "numeric_count_or_categorical",
+      "notes": "Codebook ghi miền [1,10] nhưng không cung cấp value label cho từng giá trị; không tự diễn giải mã 10 thành '10 người trở lên' nếu chưa có tài liệu bổ sung."
+    },
+    "ppmarit5": {
+      "description_vi": "Tình trạng hôn nhân (5 nhóm)",
+      "codebook_type": "Numeric (byte) có value labels",
+      "csv_type_expected": "object/string (nhãn chữ trong public CSV)",
+      "valid_codes": [1, 2, 3, 4, 5],
+      "domain": "Nhân khẩu học",
+      "csv_labels": ["Now married", "Widowed", "Divorced", "Separated", "Never married"],
+      "value_labels": {
+        "1": "Now married",
+        "2": "Widowed",
+        "3": "Divorced",
+        "4": "Separated",
+        "5": "Never married"
+      },
+      "model_type": "categorical",
+      "notes": "Biến phân loại; không coi nhãn/mã số là đại lượng liên tục."
+    },
+    "ppemploy": {
+      "description_vi": "Tình trạng việc làm hiện tại",
+      "codebook_type": "Numeric (byte) có value labels",
+      "csv_type_expected": "object/string (nhãn chữ trong public CSV)",
+      "valid_codes": [1, 2, 3],
+      "domain": "Nguồn lực kinh tế",
+      "csv_labels": ["Working full-time", "Working part-time", "Not working"],
+      "value_labels": {
+        "1": "Working full-time",
+        "2": "Working part-time",
+        "3": "Not working"
+      },
+      "model_type": "categorical",
+      "notes": "Ba nhóm trạng thái việc làm theo Codebook SHED 2024."
+    },
+    "ppinc7": {
+      "description_vi": "Thu nhập hộ gia đình (7 khoảng)",
+      "codebook_type": "Numeric (byte) có value labels",
+      "csv_type_expected": "object/string (nhãn khoảng thu nhập trong public CSV)",
+      "valid_codes": [1, 2, 3, 4, 5, 6, 7],
+      "domain": "Nguồn lực kinh tế",
+      "csv_labels": [
+        "Less than $10,000",
+        "$10,000 to $24,999",
+        "$25,000 to $49,999",
+        "$50,000 to $74,999",
+        "$75,000 to $99,999",
+        "$100,000 to $149,999",
+        "$150,000 or more"
+      ],
+      "value_labels": {
+        "1": "Less than $10,000",
+        "2": "$10,000 to $24,999",
+        "3": "$25,000 to $49,999",
+        "4": "$50,000 to $74,999",
+        "5": "$75,000 to $99,999",
+        "6": "$100,000 to $149,999",
+        "7": "$150,000 or more"
+      },
+      "model_type": "ordinal_categorical",
+      "notes": "Đây là biến phân nhóm thu nhập, không phải số thu nhập chính xác."
+    },
+    "I9": {
+      "description_vi": "Mức độ biến động thu nhập của người trả lời và vợ/chồng hoặc bạn đời (nếu có) trong 12 tháng qua",
+      "codebook_type": "Numeric (byte) có value labels",
+      "csv_type_expected": "object/string (nhãn chữ trong public CSV)",
+      "valid_codes": [1, 2, 3],
+      "domain": "Biến động thu nhập",
+      "csv_labels": [
+        "Roughly the same amount each month",
+        "Occasionally varies from month to month",
+        "Varies quite often from month to month"
+      ],
+      "value_labels": {
+        "1": "Roughly the same amount each month",
+        "2": "Occasionally varies from month to month",
+        "3": "Varies quite often from month to month"
+      },
+      "model_type": "ordinal_categorical",
+      "notes": "Đo mức độ thay đổi thu nhập giữa các tháng, không phải số tiền thu nhập."
+    }
+  },
+  "other_variables": {
+    "BNPL1": {
+      "description_vi": "Trong 12 tháng qua, người trả lời có sử dụng dịch vụ Buy Now, Pay Later để mua hàng không?",
+      "codebook_type": "Numeric (byte), mã 0/1 có nhãn",
+      "csv_type_expected": "object/string (Yes/No)",
+      "value_labels": {"0": "No", "1": "Yes"},
+      "role": "Điều kiện lọc mẫu",
+      "notes": "Trong CSV hiện tại: Yes/No. Chọn Yes để xác định mẫu nghiên cứu."
+    },
+    "BNPL3": {
+      "description_vi": "Trong 12 tháng qua, người trả lời có từng chậm thanh toán cho giao dịch BNPL không?",
+      "codebook_type": "Numeric (byte), mã 0/1 có nhãn",
+      "csv_type_expected": "object/string (Yes/No, missing theo luồng câu hỏi)",
+      "value_labels": {"0": "No", "1": "Yes"},
+      "role": "Biến mục tiêu",
+      "notes": "Trong CSV: Yes/No. Chỉ mã hóa trong nhóm BNPL1=Yes; BNPL3 thiếu ở BNPL1=No là thiếu có cấu trúc."
+    },
+    "weight": {
+      "description_vi": "Trọng số hậu phân tầng của mẫu chính, chuẩn hóa theo quy mô mẫu",
+      "codebook_type": "Numeric (double)",
+      "role": "Trọng số khảo sát cho phân tích cắt ngang một năm",
+      "notes": "Codebook khuyến nghị sử dụng cho phân tích cắt ngang một năm; không mặc định đưa vào feature GAT."
+    },
+    "weight_pop": {
+      "description_vi": "Trọng số hậu phân tầng của mẫu chính, quy đổi theo quy mô dân số Hoa Kỳ",
+      "codebook_type": "Numeric (double)",
+      "role": "Trọng số ước lượng tổng thể dân số",
+      "notes": "Dùng khi cần ước lượng tổng dân số; không mặc định đưa vào feature GAT."
+    },
+    "panel_weight": {
+      "description_vi": "Trọng số hậu phân tầng cho người tham gia khảo sát cả 2023 và 2024, chuẩn hóa theo quy mô mẫu",
+      "codebook_type": "Numeric (double)",
+      "role": "Trọng số phân tích panel",
+      "notes": "Chỉ dùng cho phân tích panel 2023–2024; missing có thể do không thuộc nhóm panel."
+    },
+    "panel_weight_pop": {
+      "description_vi": "Trọng số hậu phân tầng cho người tham gia cả 2023 và 2024, quy đổi theo quy mô dân số",
+      "codebook_type": "Numeric (double)",
+      "role": "Trọng số dân số cho phân tích panel",
+      "notes": "Chỉ dùng cho phân tích panel; không thay thế weight/weight_pop trong phân tích cắt ngang."
+    },
+    "shedid": {
+      "description_vi": "Mã định danh người trả lời SHED",
+      "codebook_type": "String / respondent identifier",
+      "role": "ID",
+      "notes": "Trong CSV tự suy kiểu số nguyên, nhưng chương trình đọc lại dưới dạng string để bảo toàn định danh; không dùng làm feature."
+    },
+    "duration": {
+      "description_vi": "Thời lượng hoàn thành khảo sát (giây)",
+      "codebook_type": "Numeric (long)",
+      "role": "Audit/context",
+      "notes": "Không mặc định đưa vào mô hình nếu chưa có lý do nghiên cứu rõ ràng."
+    }
+  },
+  "domains": {
+    "Nhân khẩu học": ["ppage", "ppeduc5", "pphhsize", "ppmarit5"],
+    "Nguồn lực kinh tế": ["ppemploy", "ppinc7"],
+    "Biến động thu nhập": ["I9"]
+  },
+  "sources": {
+    "data_page": "https://www.federalreserve.gov/consumerscommunities/shed_data.htm",
+    "codebook": "https://www.federalreserve.gov/consumerscommunities/files/SHED_2024codebook.pdf",
+    "dataset_citation": "Board of Governors of the Federal Reserve System. Survey of Household Economics and Decisionmaking [dataset]. Washington: Board of Governors, 2025. https://doi.org/10.17016/datasets.002"
+  },
+  "notes": [
+    "The public CSV stores several categorical variables as human-readable labels although the Codebook documents their numeric codes and value labels.",
+    "Expected Codebook frequencies are validation baselines, not values to force into the output.",
+    "The Codebook recommends weight and weight_pop for single-year cross-sectional analysis; panel weights apply to respondents who completed both 2023 and 2024.",
+    "pphhsize is a numeric household size variable ranging from 1 to 10; the Codebook excerpt does not provide a separate value-label table for each value.",
+    "Unweighted sample frequencies and survey-weighted estimates must be reported separately."
+  ]
+}
