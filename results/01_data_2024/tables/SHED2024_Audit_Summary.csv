@@ -1,0 +1,35 @@
+﻿section,metric,value
+overview,source_file,public2024.csv
+overview,source_file_size_mb,38.691
+overview,rows,12295
+overview,columns,751
+overview,total_cells,9233545
+overview,missing_cells_total,2163379
+overview,missing_cells_rate_pct,23.4296
+overview,columns_with_any_missing,254
+overview,columns_without_missing,497
+overview,python_dtype_counts,"{""str"": 374, ""int64"": 354, ""float64"": 22, ""string"": 1}"
+overview,iflag_columns,342
+overview,id_variable,shedid
+overview,id_unique_count,12295
+overview,id_missing_count,0
+overview,id_duplicate_rows,0
+overview,exact_duplicate_rows,0
+overview,overall_audit_status,PASS
+bnpl,all_respondents,12295
+bnpl,bnpl1_yes,1670
+bnpl,bnpl1_no,10625
+bnpl,bnpl1_missing,0
+bnpl,bnpl1_invalid,0
+bnpl,bnpl3_missing_full,10625
+bnpl,bnpl3_missing_among_nonusers_structural,10625
+bnpl,bnpl3_nonmissing_among_nonusers,0
+bnpl,bnpl3_missing_among_bnpl_users,0
+bnpl,bnpl3_invalid_among_bnpl_users,0
+bnpl,labeled_bnpl_sample,1670
+bnpl,target_0_count,1312
+bnpl,target_1_count,358
+bnpl,target_0_share_unweighted,0.785629
+bnpl,target_1_share_unweighted,0.214371
+bnpl,majority_to_minority_ratio,3.664804
+bnpl,structural_missing_note,BNPL3 thiếu ở BNPL1=No là thiếu theo luồng câu hỏi; không gán các trường hợp này thành target=0.
