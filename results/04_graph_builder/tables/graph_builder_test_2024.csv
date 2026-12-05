@@ -1,0 +1,11 @@
+﻿Mã kiểm thử,Nội dung kiểm thử,Kết quả mong đợi,Kết quả thực tế,Trạng thái
+TC01,Số lượng đồ thị,1.670,1670,PASS
+TC02,Số nút trong mỗi đồ thị,10,10 nút/đồ thị,PASS
+TC03,Số cạnh trong mỗi đồ thị,24,24 cạnh/đồ thị,PASS
+TC04,Kích thước ma trận đặc trưng X,"(10, 23)",Đúng,PASS
+TC05,Kích thước edge_index,"(2, 24)",Đúng,PASS
+TC06,Nhãn mục tiêu cấp đồ thị,0 hoặc 1,Đúng,PASS
+TC07,Đặc trưng không chứa NaN/Inf,Không có NaN/Inf,Đúng,PASS
+TC08,Chỉ số nút trong phạm vi hợp lệ,0 đến 9,Đúng,PASS
+TC09,Cấu trúc 14 cạnh liên kết và 10 self-loop,Đúng 24 cạnh theo thiết kế,Đúng,PASS
+TC10,Phân bố nhãn,0: 1.312; 1: 358,0: 1312; 1: 358,PASS
