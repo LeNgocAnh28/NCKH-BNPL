@@ -1,0 +1,141 @@
+{
+  "dataset_path": "D:\\NCKH-BNPL\\NCKH-BNPL\\results\\04_graph_builder\\tables\\graph_dataset.pt",
+  "number_of_graphs": 1670,
+  "label_counts": {
+    "0": 1312,
+    "1": 358
+  },
+  "split_sizes": {
+    "train": 1168,
+    "validation": 250,
+    "test": 252
+  },
+  "split_label_counts": {
+    "train": {
+      "0": 918,
+      "1": 250
+    },
+    "validation": {
+      "0": 196,
+      "1": 54
+    },
+    "test": {
+      "0": 198,
+      "1": 54
+    }
+  },
+  "model_config": {
+    "in_channels": 23,
+    "hidden_channels": 16,
+    "graph_channels": 32,
+    "heads": 4,
+    "dropout": 0.2,
+    "domain_node_ids": [
+      7,
+      8,
+      9
+    ]
+  },
+  "training_config": {
+    "seed": 42,
+    "epochs_requested": 300,
+    "epochs_completed": 105,
+    "best_epoch": 75,
+    "patience": 30,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0005,
+    "class_weights_from_train": {
+      "0": 0.6361655592918396,
+      "1": 2.3359999656677246
+    }
+  },
+  "validation": {
+    "loss": 0.6322099575996399,
+    "metrics_at_threshold_0_5": {
+      "threshold": 0.5,
+      "n": 250,
+      "accuracy": 0.612,
+      "precision_class_1": 0.31932773109243695,
+      "recall_class_1": 0.7037037037037037,
+      "f1_class_1": 0.4393063583815029,
+      "roc_auc": 0.6992157974300831,
+      "average_precision": 0.3747749710744992,
+      "confusion_matrix_labels_0_1": [
+        [
+          115,
+          81
+        ],
+        [
+          16,
+          38
+        ]
+      ]
+    },
+    "threshold_selected_by_validation_f1": 0.4478520452976227,
+    "metrics_at_selected_threshold": {
+      "threshold": 0.4478520452976227,
+      "n": 250,
+      "accuracy": 0.584,
+      "precision_class_1": 0.3188405797101449,
+      "recall_class_1": 0.8148148148148148,
+      "f1_class_1": 0.4583333333333333,
+      "roc_auc": 0.6992157974300831,
+      "average_precision": 0.3747749710744992,
+      "confusion_matrix_labels_0_1": [
+        [
+          102,
+          94
+        ],
+        [
+          10,
+          44
+        ]
+      ]
+    }
+  },
+  "test_unweighted": {
+    "loss": 0.6426101667540414,
+    "metrics_at_threshold_0_5": {
+      "threshold": 0.5,
+      "n": 252,
+      "accuracy": 0.5952380952380952,
+      "precision_class_1": 0.3064516129032258,
+      "recall_class_1": 0.7037037037037037,
+      "f1_class_1": 0.42696629213483145,
+      "roc_auc": 0.6661054994388328,
+      "average_precision": 0.3551836113892642,
+      "confusion_matrix_labels_0_1": [
+        [
+          112,
+          86
+        ],
+        [
+          16,
+          38
+        ]
+      ]
+    },
+    "metrics_at_validation_selected_threshold": {
+      "threshold": 0.4478520452976227,
+      "n": 252,
+      "accuracy": 0.5079365079365079,
+      "precision_class_1": 0.2635135135135135,
+      "recall_class_1": 0.7222222222222222,
+      "f1_class_1": 0.38613861386138615,
+      "roc_auc": 0.6661054994388328,
+      "average_precision": 0.3551836113892642,
+      "confusion_matrix_labels_0_1": [
+        [
+          89,
+          109
+        ],
+        [
+          15,
+          39
+        ]
+      ]
+    }
+  },
+  "note": "Các metric trong báo cáo này là không trọng số. Survey weights không được đưa vào X và chưa được sử dụng trong loss hoặc metric. Threshold được chọn trên validation, không sử dụng nhãn test để chọn threshold."
+}
