@@ -1,0 +1,5 @@
+﻿model,params,split,Accuracy,Precision,Recall,F1,ROC_AUC,PR_AUC_AP,Log_Loss,Brier_Score
+unweighted,"{'hidden_layer_sizes': [64], 'alpha': 0.001}",validation,0.728,0.3056,0.2037,0.2444,0.668,0.361,0.5909,0.1814
+unweighted,"{'hidden_layer_sizes': [64], 'alpha': 0.001}",test,0.7103,0.2121,0.1296,0.1609,0.5811,0.2828,0.6739,0.2033
+balanced,"{'hidden_layer_sizes': [64, 32], 'alpha': 0.001}",validation,0.708,0.3333,0.3519,0.3423,0.6704,0.3452,1.748,0.2471
+balanced,"{'hidden_layer_sizes': [64, 32], 'alpha': 0.001}",test,0.7222,0.3333,0.2963,0.3137,0.6449,0.2936,1.6653,0.2499

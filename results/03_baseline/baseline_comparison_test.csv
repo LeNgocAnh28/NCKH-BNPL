@@ -1,0 +1,7 @@
+﻿Model,Variant,Split,Best_Params,Accuracy,Precision,Recall,F1,ROC_AUC,PR_AUC_AP,Log_Loss,Brier_Score
+Logistic Regression,unweighted,test,default,0.7778,0.4,0.0741,0.125,0.6713,0.3429,0.4959,0.1621
+Logistic Regression,balanced,test,default,0.5873,0.2807,0.5926,0.381,0.6712,0.3384,0.6768,0.2396
+Random Forest,balanced,test,"{'max_depth': None, 'min_samples_leaf': 2}",0.6706,0.3333,0.537,0.4113,0.6539,0.3149,0.5965,0.207
+MLP,balanced,test,"{'hidden_layer_sizes': [64, 32], 'alpha': 0.001}",0.7222,0.3333,0.2963,0.3137,0.6449,0.2936,1.6653,0.2499
+Random Forest,unweighted,test,"{'max_depth': None, 'min_samples_leaf': 2}",0.7659,0.2727,0.0556,0.0923,0.6439,0.3287,0.5069,0.1648
+MLP,unweighted,test,"{'hidden_layer_sizes': [64], 'alpha': 0.001}",0.7103,0.2121,0.1296,0.1609,0.5811,0.2828,0.6739,0.2033
